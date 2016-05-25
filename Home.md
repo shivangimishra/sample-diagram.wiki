@@ -1,4 +1,4 @@
-<img src="C:\Users\shivangi\AppData\Roaming\Skype\My Skype Received Files\Slide1.gif" alt="Slide1" style="width:304px;height:228px;">
+file:///C:/Users/shivangi/AppData/Roaming/Skype/My%20Skype%20Received%20Files/Slide1.GIF
 
 
 
