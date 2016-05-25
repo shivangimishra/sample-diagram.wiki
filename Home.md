@@ -1,1 +1,1 @@
-![slide1](https://cloud.githubusercontent.com/assets/18183011/15505022/4a6a0bd4-21df-11e6-97d7-4f4e212bb822.GIF)
+![](C:\Users\shivangi\AppData\Roaming\Skype\My Skype Received Files\Slide1.GIF)![slide1]
