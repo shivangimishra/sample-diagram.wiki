@@ -1,1 +1,1 @@
-![](C:\Users\shivangi\AppData\Roaming\Skype\My Skype Received Files\Slide1.GIF)![slide1]
+![](http://postimg.org/image/5kfjrwrvf/5825e070/)
