@@ -1,1 +1,1 @@
-![](http://postimg.org/image/5kfjrwrvf/5825e070/)
+http://postimg.org/image/5kfjrwrvf/5825e070/
